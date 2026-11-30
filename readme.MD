@@ -37,3 +37,15 @@ I tested:
 ## Assistance
 
 I used instructor materials, course resources, and Copilot to help understand the search contracts and implement the required algorithms.
+
+## Instructor Comments
+
+### Quality Work
+
+- Your traces make the sorted-order requirement and the deliberate binary-search miss visible.
+- Your README clearly explains the any-match policy.
+
+### Suggested Improvements
+
+- Make the submitted test command execute the checks, and assert expected records and trace values rather than only checking for a non-`None` position.
+- Briefly distinguish search cost from the work needed to prepare a sorted view.
